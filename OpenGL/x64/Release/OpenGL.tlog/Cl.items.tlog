@@ -1,0 +1,12 @@
+C:\Users\Oleg\developer\OpenGL\OpenGL\lib\glad.c;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\glad.obj
+C:\Users\Oleg\developer\OpenGL\OpenGL\lib\stb.cpp;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\stb.obj
+C:\Users\Oleg\developer\OpenGL\OpenGL\src\Camera.cpp;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\Camera.obj
+C:\Users\Oleg\developer\OpenGL\OpenGL\src\io\Keyboard.cpp;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\Keyboard.obj
+C:\Users\Oleg\developer\OpenGL\OpenGL\src\Light.cpp;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\Light.obj
+C:\Users\Oleg\developer\OpenGL\OpenGL\src\main.cpp;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\main.obj
+C:\Users\Oleg\developer\OpenGL\OpenGL\src\Material.cpp;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\Material.obj
+C:\Users\Oleg\developer\OpenGL\OpenGL\src\Mesh.cpp;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\Mesh.obj
+C:\Users\Oleg\developer\OpenGL\OpenGL\src\Model.cpp;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\Model.obj
+C:\Users\Oleg\developer\OpenGL\OpenGL\src\models\Cross.cpp;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\Cross.obj
+C:\Users\Oleg\developer\OpenGL\OpenGL\src\Shader.cpp;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\Shader.obj
+C:\Users\Oleg\developer\OpenGL\OpenGL\src\Texture.cpp;C:\Users\Oleg\developer\OpenGL\OpenGL\x64\Release\Texture.obj
